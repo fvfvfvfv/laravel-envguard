@@ -1,0 +1,61 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "fvfvfvfv/laravel-envguard",
+    "description": "Typed, validated, documented environment schema for Laravel — replaces .env.example with real tooling.",
+    "keywords": ["laravel", "env", "environment", "validation", "schema", "dotenv", "config", "deployment"],
+    "homepage": "https://github.com/fvfvfvfv/laravel-envguard",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "fvfvfvfv",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/fvfvfvfv/laravel-envguard/issues",
+        "source": "https://github.com/fvfvfvfv/laravel-envguard"
+    },
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/console": "^11.0|^12.0",
+        "illuminate/validation": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0",
+        "pestphp/pest": "^3.0",
+        "pestphp/pest-plugin-laravel": "^3.0"
+    },
+    "suggest": {
+        "laravel/forge-sdk": "^3.0 — Required for the Forge remote adapter",
+        "phpseclib/phpseclib": "^3.0 — Required for the SSH remote adapter"
+    },
+    "autoload": {
+        "psr-4": {
+            "Fvfvfvfv\\EnvGuard\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Fvfvfvfv\\EnvGuard\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Fvfvfvfv\\EnvGuard\\EnvGuardServiceProvider"
+            ],
+            "aliases": {
+                "EnvGuard": "Fvfvfvfv\\EnvGuard\\Facades\\EnvGuard"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
